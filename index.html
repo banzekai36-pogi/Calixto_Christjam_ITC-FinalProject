@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tapsilog Store - Authentic Filipino Breakfast</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Tapsilog Store</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Welcome to Jam Tapsilog</h2>
+            <p>Experience the authentic taste of Filipino breakfast. Tapa, Sinangag, and Itlog - the perfect trio!</p>
+            <a href="#menu" class="btn-primary">View Menu</a>
+        </div>
+        <div class="hero-image">
+            <img src="./logo-removebg-preview.png" alt="Delicious Tapsilog" id="hero-img">
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-items">
+                <div class="menu-item">
+                    <img src="./p1.jpg" alt="Classic Tapsilog">
+                    <h3>Classic Tapsilog</h3>
+                    <p>Marinated beef tapa, garlic fried rice, and fried egg. ₱120</p>
+                    <button class="btn-secondary add-to-cart" data-item="Classic Tapsilog" data-price="120">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="./p2.webp" alt="Spicy Tapsilog">
+                    <h3>Spicy Tapsilog</h3>
+                    <p>Spicy marinated beef tapa, garlic fried rice, and fried egg. ₱130</p>
+                    <button class="btn-secondary add-to-cart" data-item="Spicy Tapsilog" data-price="130">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="./p3.jpg" alt="Chicken Tapsilog">
+                    <h3>Chicken Tapsilog</h3>
+                    <p>Marinated chicken tapa, garlic fried rice, and fried egg. ₱110</p>
+                    <button class="btn-secondary add-to-cart" data-item="Chicken Tapsilog" data-price="110">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Tapsilog Store brings you the authentic flavors of Filipino cuisine. Our tapsilog is made with the finest ingredients, marinated to perfection, and served fresh every day. Come experience the taste of home!</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Address: 123 Main Street, Manila, Philippines</p>
+            <p>Phone: (02) 123-4567</p>
+            <p>Email: info@tapsilogstore.com</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Tapsilog Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Simple Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Order</h2>
+            <div id="cart-items"></div>
+            <p>Total: ₱<span id="total-price">0</span></p>
+            <button id="checkout-btn" class="btn-primary">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Cart Button -->
+    <div id="cart-btn" class="cart-button">
+        <span id="cart-count">0</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
